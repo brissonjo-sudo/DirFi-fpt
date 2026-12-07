@@ -8,6 +8,43 @@ Versionnage sémantique **MAJEUR.MINEUR.PATCH**.
 
 ---
 
+## [1.1.0] — 2026-12-07 — atténuations de charges de personnel, frontières avec `drh-fpt`
+
+MINEUR : nouvelles frontières (ADR-0004). Retour d'usage : un sujet à cheval
+entre ressources humaines et finances n'était couvert par aucun des deux
+skills. Garde-fous §5.2 et §5.3 et champ `description:` inchangés.
+
+- **`references/execution-recette.md` §5.10** (nouveau) : remboursements sur
+  charges de personnel. Nature (compensation d'une charge déjà payée),
+  critère « à l'euro » / forfaitaire, chapitre globalisé 013, circuit de
+  droit commun, partage des rôles. Rubriques liées alignées (§1, §2, §4, §7,
+  §8, §9, §11, §12).
+- **Lu, et comment** : instruction M57, tome II §1.3.2.1 et tome I
+  (commentaire des comptes de charges de personnel), version applicable au
+  01/01/2026 ; relecture du tome II sur les rectifications de mandats et de
+  l'article 1er de l'arrêté du 30 décembre 2025 le 07/12/2026.
+  `references/references-verifiees.md` §9 (nouveau). Aucun numéro de compte
+  détaillé n'est écrit.
+- **À vérifier** : imputation des remboursements d'un assureur statutaire ;
+  qualification, imputation et rattachement d'un trop-versé individuel.
+  Distinguer l'écriture type d'une créance de remboursement et la
+  rectification d'un mandat (exercice en cours ou clos).
+- **`references/prospective-analyse.md` §5.7** : comparer à périodes égales ;
+  isoler régularisations et recouvrements ponctuels ; ne pas calibrer une
+  prévision sur une année exceptionnelle (méthode).
+- **`SKILL.md` §5.5** : trois frontières nommées avec `drh-fpt` (indu de
+  rémunération, atténuations de charges, plan d'économies sur la masse
+  salariale). Aucune règle statutaire ou sociale n'entre dans le dépôt :
+  subrogation, délais de réclamation et régime selon l'affiliation sont
+  seulement nommés et renvoyés.
+- **`SKILL.md` §1 et §5.6** : régime des indemnités de fonction et des frais
+  des élus déclaré hors périmètre (→ `recherche-juridique`) ; l'inscription
+  budgétaire et l'imputation restent ici.
+- **Corrigé** : le tableau du §5.6 était coupé par le paragraphe « Une
+  frontière ne s'illustre pas. », ce qui sortait trois lignes du tableau. Le
+  tableau est d'un seul tenant ; le paragraphe le suit, inchangé.
+- Non mesuré par une campagne.
+
 ## [1.0.7] — 2026-11-03 — garde-fou budgétaire aligné sur les comptes approuvés
 
 PATCH : correctif de fond, sans nouvelle branche ni nouvel objet.

@@ -102,7 +102,7 @@ claude plugin marketplace add brissonjo-sudo/DirFi-fpt
 
 ```
 python3 scripts/package_skill.py
-# produit dist/dirfi-fpt-1.0.7.zip
+# produit dist/dirfi-fpt-1.1.0.zip
 ```
 
 ## Validation
@@ -124,6 +124,8 @@ tracées dans `docs/adr/`. Deux revues annuelles : **revue de loi de finances**
 en janvier, **revue de rentrée** au 1er septembre.
 
 ## Version
+
+**v1.1.0 — atténuations de charges de personnel et frontières avec `drh-fpt`.** Remboursements sur charges de personnel (nature, chapitre, circuit, partage des rôles), méthode de comparaison d'un exercice à l'autre, trois frontières nommées, indemnités et frais des élus déclarés hors périmètre. Non mesurée.
 
 **v1.0.7 — garde-fou budgétaire aligné sur les comptes approuvés.** Le déclencheur du §5.3 vise les comptes approuvés (compte financier unique, ou compte administratif selon le régime applicable à l'exercice).
 
