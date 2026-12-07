@@ -1,6 +1,6 @@
 ---
 tags: [skill/dirfi-fpt, index]
-version: 1.0.7
+version: 1.1.0
 date: 2026-09-15
 ---
 

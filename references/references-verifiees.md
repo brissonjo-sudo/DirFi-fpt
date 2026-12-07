@@ -237,6 +237,20 @@ un agent relève de `drh-fpt` (renvoi de `SKILL.md` §5.5).
 |---|---|---|---|---|
 | Absence d'indemnité de départ à la retraite instituée ; repère CIA strictement conditionnel et renvoi vers drh-fpt | Réponse du ministère de l'action publique, de la fonction publique et de la simplification du 22/05/2025 à la question écrite n° 01222 — [Sénat](https://www.senat.fr/questions/base/2024/qSEQ241001222.html) | sans identifiant Légifrance, senat.fr | 2026-10-21 | consultée — doctrine administrative ; vérifications d'applicabilité à reprendre côté drh-fpt |
 
+
+## 9. Instruction budgétaire et comptable M57 consultée hors Légifrance
+
+L'instruction M57 a été consultée sur le site officiel des collectivités
+locales, non sur Légifrance. Cette section consigne les passages
+réellement consultés, avec leur mode de lecture. Aucun numéro de compte
+détaillé n'y figure (`nomenclature-m57.md`, en-tête) : seuls les chapitres
+globalisés sont nommés. L'arrêté qui approuve l'instruction n'a pas été relu.
+
+| Objet | Référence | Identifiant | Date de vérification | Statut |
+|---|---|---|---|---|
+| Chapitres globalisés de la section de fonctionnement : chapitre de recettes « Atténuations de charges » codifié 013 (et chapitre de dépenses « Charges de personnel et frais assimilés » codifié 012, déjà cité au §5.5 de `SKILL.md`) | Instruction budgétaire et comptable M57, **tome II** « Le cadre budgétaire », titre 1, chap. 3, §1.3.2.1 « Les chapitres globalisés de dépenses et de recettes », p. 52, version applicable au 01/01/2026 — [DGCL](https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/budget/instructions-budgetaires-et-comptables/le-referentiel-m57/le-referentiel-budgetaire-et-comptable-m57) | sans identifiant Légifrance ; PDF « M57 tome II cadre budgétaire 2026 » | 2026-12-07 | consultée — lecture visuelle du PDF officiel dans le navigateur ; liste des comptes du chapitre à relire à chaque exercice |
+| Comptes de remboursements sur rémunérations et sur charges de personnel : crédités des remboursements des organismes sociaux et du personnel (dont le trop versé sur rémunérations, écriture type) ; critère « à l'euro » (atténuation de charges) / forfaitaire (subvention ou participation) | Instruction budgétaire et comptable M57, **tome I**, commentaire des comptes de charges de personnel, encadré « Remarque sur les remboursements sur charges de personnel » et « Technique budgétaire et comptable », p. 256-259, version 01/01/2026 | sans identifiant Légifrance ; PDF « M57_Tome_1_01012026_vdef » | 2026-12-07 | consultée — lecture visuelle, extraits concordants par WebFetch (relus par le relecteur le 07/12/2026, synthèse WebFetch, non au mot près) ; imputation des remboursements d'un assureur statutaire **non trouvée** ; aucune distinction lue selon l'exercice de régularisation d'un trop-versé |
+
 ---
 
 ## Procédure de mise à jour

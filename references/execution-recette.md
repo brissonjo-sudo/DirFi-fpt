@@ -13,13 +13,15 @@
   amiable puis contentieux, admissions en non-valeur et créances éteintes,
   prescription de l'action en recouvrement, régies de recettes (principe),
   tarification des services publics locaux, produits des services, du
-  domaine, redevances d'occupation, annulation et réduction de titre.
+  domaine, redevances d'occupation, annulation et réduction de titre,
+  atténuations de charges de personnel (§5.10).
 - **Exclusions** : la **fiscalité locale** et les **dotations** →
   `fiscalite-locale.md` et `dotations-perequation.md` ; le **détail
   opérationnel de la régie** (acte constitutif, nomination, cautionnement,
   contrôles) → `objets/regie.md` (pointer, ne pas dupliquer) ; l'**ouverture
   budgétaire** des recettes et le calendrier → `budget-cycle.md` ; les
-  **règles d'imputation** → `nomenclature-m57.md`.
+  **règles d'imputation** → `nomenclature-m57.md` (seul le chapitre des
+  atténuations de charges est nommé au §5.10).
 
 ---
 
@@ -41,6 +43,8 @@
 - Que recouvrent les produits des services, du domaine, et les redevances
   d'occupation ?
 - Comment annuler ou réduire un titre déjà émis, et quels en sont les effets ?
+- Comment traiter et analyser les remboursements sur charges de personnel
+  (§5.10) ?
 
 ---
 
@@ -80,6 +84,8 @@ gracieuse) sans avoir d'abord vérifié que les actes de poursuite utiles ont
   modulé selon critères objectifs, gratuité) et son fondement.
 - **Existence d'une convention ou d'un titre d'occupation** du domaine public
   fondant une redevance.
+- **Origine d'un remboursement sur charges de personnel** : organisme social,
+  agent (trop-versé), assureur, remboursement forfaitaire (§5.10).
 
 ---
 
@@ -258,6 +264,50 @@ gracieuse) sans avoir d'abord vérifié que les actes de poursuite utiles ont
   l'absence de perspective de recouvrement, la voie régulière est l'admission
   en non-valeur (§5.4), pas la réduction.
 
+### 5.10 Atténuations de charges de personnel
+
+- **Nature** : un remboursement **à l'euro** sur rémunérations ou sur charges
+  de personnel compense une charge **déjà payée** ; ce n'est pas un produit
+  nouveau. L'instruction M57 le retrace en atténuation de charges, dans un
+  chapitre de **recettes de fonctionnement** (ci-dessous) ; il ne se lit donc
+  ni comme une dépense négative au chapitre 012, ni comme un produit
+  exceptionnel (déduction, non écrite telle quelle dans les passages lus).
+- **Critère de l'instruction** : remboursement **à l'euro** (compensation) →
+  atténuation de charges ; remboursement **forfaitaire** → assimilé à une
+  subvention ou participation, autre nature de recette. Une même dépense peut
+  donner lieu aux deux parts. Ne pas classer soi-même un dispositif donné sans
+  relire l'instruction.
+- **Chapitre** : chapitre globalisé de recettes **013 « Atténuations de
+  charges »**. Comptes : ceux de remboursements sur rémunérations et sur
+  charges de personnel, crédités des remboursements des organismes sociaux
+  et, pour l'un d'eux, du personnel ; numéros et liste à relire dans le plan
+  de comptes de l'exercice en cause (`nomenclature-m57.md` §6.1). Instruction
+  M57, tome II §1.3.2.1 (p. 52) et tome I, commentaire des comptes de charges
+  de personnel (p. 256-259), version applicable au 01/01/2026, consultés le
+  **07/12/2026** par lecture visuelle des PDF officiels dans un navigateur,
+  sans téléchargement (provenance : `references/references-verifiees.md` §9).
+- **Remboursements d'un assureur statutaire** : imputation **à vérifier dans
+  l'instruction en vigueur** — aucun passage lu ne la fixe. Ne pas la
+  rattacher d'office au chapitre 013.
+- **Circuit** : celui de droit commun, sans règle propre identifiée — §5.1,
+  §5.2, §5.3, §5.5 et §5.9 ; rattachement à l'exercice du droit constaté
+  (`nomenclature-m57.md` §5.7).
+- **Trop-versé de rémunération** : l'instruction donne une écriture type de
+  constatation d'un trop-versé sur rémunérations au crédit d'un compte de
+  remboursement sur rémunérations. Lorsqu'il est ainsi constaté, il vient lui
+  aussi en atténuation de charges, ce qui peut fausser une comparaison d'un
+  exercice à l'autre (`prospective-analyse.md` §5.7). Le passage lu ne
+  distingue pas selon que le trop-versé est régularisé sur l'exercice du
+  versement (annulation ou réduction de mandat) ou sur un exercice ultérieur
+  (titre de recettes), ni ne fixe l'exercice de rattachement : **à vérifier**
+  dans l'instruction ou auprès du comptable public.
+- **Partage des rôles** (méthode recommandée) : la DRH qualifie l'indu,
+  constitue et suit les dossiers auprès des organismes et de l'assureur ;
+  l'ordonnateur liquide et émet le titre ; le comptable recouvre,
+  l'ordonnateur appuie (§5.3). Subrogation, délais de réclamation, régime
+  selon l'affiliation de l'agent, déclaration à l'assureur : à faire vérifier,
+  `BASCULE drh-fpt` ou `recherche-juridique` — rien à trancher ici.
+
 ---
 
 ## 6. Calculs et procédures
@@ -311,7 +361,8 @@ dès que la question porte sur :
 - le **régime exact** (planchers, plafonds, méthode de calcul) d'une redevance
   d'occupation du domaine public ;
 - toute **réforme récente** touchant le recouvrement des créances publiques
-  locales.
+  locales ;
+- l'**imputation** d'un remboursement d'assureur ou forfaitaire (§5.10).
 
 ---
 
@@ -341,6 +392,8 @@ dès que la question porte sur :
    réservé au comptable.
 10. Citer un **délai de prescription, un plafond ou un taux** de mémoire au
     lieu de le marquer « à vérifier ».
+11. Lire une baisse du chapitre 013 comme une hausse du 012, ou la comparer
+    sans isoler les régularisations et indus recouvrés (§5.10).
 
 ---
 
@@ -357,6 +410,9 @@ dès que la question porte sur :
 | Méthode et éventuels planchers/plafonds de calcul d'une redevance d'occupation du domaine public | **À vérifier** |
 | Étendue exacte d'une délégation tarifaire consentie à l'exécutif | **À vérifier**, propre à chaque collectivité |
 | Conditions précises de qualification d'une créance éteinte | **À vérifier** |
+| Liste et numéros des comptes du chapitre 013 | **À relire** dans l'instruction de l'exercice en cause |
+| Imputation des remboursements d'un assureur statutaire | **À vérifier** |
+| Traitement d'un trop-versé selon l'exercice de sa régularisation (mandat ou titre) | **À vérifier** |
 
 ---
 
@@ -388,6 +444,7 @@ cautionnement) → `objets/regie.md`, ne pas le reproduire ici.
 | Tarification et principe d'égalité | Élevé | Stable dans le principe, critère à documenter |
 | Domaine public vs domaine privé | Moyen à élevé | À qualifier au cas par cas |
 | Annulation / réduction de titre | Moyen | Stable dans la méthode |
+| Atténuations de charges de personnel | Moyen | Chapitre consulté ; imputation de l'assureur à vérifier |
 
 ---
 
@@ -415,3 +472,5 @@ cautionnement) → `objets/regie.md`, ne pas le reproduire ici.
     question glisse vers la fiscalité ou les dotations ?
 11. Couple **[risque / confiance]** (§11) indiqué quand utile à la décision ?
 12. **Écrit** demandé effectivement produit ?
+13. Si remboursement sur charges de personnel : chapitre, critère « à l'euro »
+    et frontière `drh-fpt` traités (§5.10) ?

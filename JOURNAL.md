@@ -302,3 +302,36 @@
   compte administratif selon le régime applicable), sans retirer de cas ;
   corriger le renvoi en §5.3.
 - **Statut** : intégré v1.0.7
+
+### 2026-12-07 — Remboursements sur charges de personnel : sujet sans propriétaire
+
+- **Type** : lacune
+- **Branche** : `references/execution-recette.md`, `references/prospective-analyse.md`, `SKILL.md` §5.5
+- **Contexte (anonymisé)** : cas type d'une collectivité qui constate une
+  baisse de ses remboursements sur rémunérations d'un exercice à l'autre et
+  se demande si la direction des ressources humaines doit « augmenter » cette
+  recette.
+- **Constat** : ni `dirfi-fpt` ni `drh-fpt` ne nommaient ce sujet. La
+  frontière §5.5 était formulée par objet statutaire, sans cas mixte : indu
+  de rémunération, atténuations de charges et plan d'économies sur la masse
+  salariale n'y figuraient pas. La comparaison d'exercices n'invitait ni à
+  comparer à périodes égales, ni à isoler les régularisations.
+- **Action proposée** : §5.10 de la branche recette, deux compléments de
+  méthode en prospective, trois lignes de frontière (ADR-0004).
+- **Statut** : intégré v1.1.0
+
+### 2026-12-07 — Atténuations de charges : points non établis
+
+- **Type** : lacune
+- **Branche** : `references/execution-recette.md` §5.10, §9
+- **Contexte (anonymisé)** : même lot.
+- **Constat** : non établis par les passages lus de l'instruction M57 —
+  imputation des remboursements d'un assureur statutaire ; traitement d'un
+  trop-versé selon qu'il est régularisé sur l'exercice du versement ou sur un
+  exercice ultérieur ; libellés exacts des comptes. Le tome II n'a été lu
+  qu'à l'écran ; l'arrêté approuvant l'instruction n'a pas été relu. La
+  branche décrit le régime du titre de recettes sans en citer le texte de
+  base.
+- **Action proposée** : relire l'instruction et le texte de base du titre
+  avant toute affirmation ; ne rien écrire d'ici là.
+- **Statut** : à traiter
