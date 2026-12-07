@@ -401,7 +401,7 @@ financière complexe, ou besoin d'un identifiant traçable.
 | Inscription budgétaire d'une mesure RH et son **coût** | **Régime indemnitaire** (RIFSEEP, IFSE, plafonds, délibération instituant le régime) |
 | Imputation comptable d'une dépense de personnel | Instances et dialogue social (CST, F3SCT), lignes directrices de gestion |
 | Financement d'une protection fonctionnelle | **Procédure** disciplinaire et droits de la défense |
-| **Indu de rémunération** : émission et recouvrement du titre (`references/execution-recette.md`) | Qualification de l'indu, délai, retenue sur la paie, notification à l'agent |
+| **Indu de rémunération** : circuit comptable selon l'opération (créance ou rectification du mandat ; `references/execution-recette.md` §5.10) | Qualification de l'indu, délai, retenue sur la paie, notification à l'agent |
 | **Atténuations de charges** : analyse budgétaire, imputation, titre (`references/execution-recette.md` §5.10) | Constitution et suivi des dossiers auprès des organismes et de l'assureur |
 | **Plan d'économies sur la masse salariale** : inscription budgétaire, cadrage global | Méthode et chiffrage des mesures |
 

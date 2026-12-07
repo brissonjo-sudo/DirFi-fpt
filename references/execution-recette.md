@@ -266,12 +266,11 @@ gracieuse) sans avoir d'abord vérifié que les actes de poursuite utiles ont
 
 ### 5.10 Atténuations de charges de personnel
 
-- **Nature** : un remboursement **à l'euro** sur rémunérations ou sur charges
-  de personnel compense une charge **déjà payée** ; ce n'est pas un produit
-  nouveau. L'instruction M57 le retrace en atténuation de charges, dans un
-  chapitre de **recettes de fonctionnement** (ci-dessous) ; il ne se lit donc
-  ni comme une dépense négative au chapitre 012, ni comme un produit
-  exceptionnel (déduction, non écrite telle quelle dans les passages lus).
+- **Nature** : pour les remboursements d'organismes sociaux visés par le
+  tome I, le remboursement **à l'euro** compense la charge. Il est retracé en
+  atténuation de charges, dans un chapitre de **recettes de fonctionnement**,
+  et non en diminution de la dépense initiale au chapitre 012. Ne pas étendre
+  ce traitement à la rectification d'un mandat ni à tout versement d'un tiers.
 - **Critère de l'instruction** : remboursement **à l'euro** (compensation) →
   atténuation de charges ; remboursement **forfaitaire** → assimilé à une
   subvention ou participation, autre nature de recette. Une même dépense peut
@@ -282,10 +281,10 @@ gracieuse) sans avoir d'abord vérifié que les actes de poursuite utiles ont
   charges de personnel, crédités des remboursements des organismes sociaux
   et, pour l'un d'eux, du personnel ; numéros et liste à relire dans le plan
   de comptes de l'exercice en cause (`nomenclature-m57.md` §6.1). Instruction
-  M57, tome II §1.3.2.1 (p. 52) et tome I, commentaire des comptes de charges
-  de personnel (p. 256-259), version applicable au 01/01/2026, consultés le
-  **07/12/2026** par lecture visuelle des PDF officiels dans un navigateur,
-  sans téléchargement (provenance : `references/references-verifiees.md` §9).
+  M57, [tome II §1.3.2.1 (p. 52)](https://www.collectivites-locales.gouv.fr/files/files/2.%20G%C3%A9rer%20les%20finances%20publiques%20locales/1.%20Le%20budget/3.%20Instructions%20budg%C3%A9taires%20et%20comptables/Le%20r%C3%A9f%C3%A9rentiel%20M57/2026/M57%20tome%20II%20cadre%20budg%C3%A9taire%202026.pdf#page=52) et
+  [tome I, commentaire des comptes de charges de personnel (p. 259)](https://www.collectivites-locales.gouv.fr/files/files/2.%20G%C3%A9rer%20les%20finances%20publiques%20locales/1.%20Le%20budget/3.%20Instructions%20budg%C3%A9taires%20et%20comptables/Le%20r%C3%A9f%C3%A9rentiel%20M57/2026/M57_Tome_1_01012026_vdef.pdf#page=259),
+  version applicable au 01/01/2026 ; passages relus le **07/12/2026**
+  (provenance : `references/references-verifiees.md` §9).
 - **Remboursements d'un assureur statutaire** : imputation **à vérifier dans
   l'instruction en vigueur** — aucun passage lu ne la fixe. Ne pas la
   rattacher d'office au chapitre 013.
@@ -296,15 +295,18 @@ gracieuse) sans avoir d'abord vérifié que les actes de poursuite utiles ont
   constatation d'un trop-versé sur rémunérations au crédit d'un compte de
   remboursement sur rémunérations. Lorsqu'il est ainsi constaté, il vient lui
   aussi en atténuation de charges, ce qui peut fausser une comparaison d'un
-  exercice à l'autre (`prospective-analyse.md` §5.7). Le passage lu ne
-  distingue pas selon que le trop-versé est régularisé sur l'exercice du
-  versement (annulation ou réduction de mandat) ou sur un exercice ultérieur
-  (titre de recettes), ni ne fixe l'exercice de rattachement : **à vérifier**
-  dans l'instruction ou auprès du comptable public.
+  exercice à l'autre (`prospective-analyse.md` §5.7). Cette écriture n'est
+  pas la règle de rectification du mandat initial : pour celle-ci, le
+  [tome II, « Réductions et annulations de mandats », p. 129-130](https://www.collectivites-locales.gouv.fr/files/files/2.%20G%C3%A9rer%20les%20finances%20publiques%20locales/1.%20Le%20budget/3.%20Instructions%20budg%C3%A9taires%20et%20comptables/Le%20r%C3%A9f%C3%A9rentiel%20M57/2026/M57%20tome%20II%20cadre%20budg%C3%A9taire%202026.pdf#page=129)
+  distingue le mandat de l'exercice en cours (mandat correctif à l'article
+  initial) et le mandat d'un exercice clos (titre de régularisation ; en
+  fonctionnement, pas au chapitre 013). Qualifier la nature de l'opération et
+  confirmer le rattachement et l'imputation avec le comptable public avant
+  d'appliquer l'une de ces écritures.
 - **Partage des rôles** (méthode recommandée) : la DRH qualifie l'indu,
   constitue et suit les dossiers auprès des organismes et de l'assureur ;
-  l'ordonnateur liquide et émet le titre ; le comptable recouvre,
-  l'ordonnateur appuie (§5.3). Subrogation, délais de réclamation, régime
+  lorsqu'un titre est nécessaire, l'ordonnateur le liquide et l'émet ; le
+  comptable recouvre et l'ordonnateur appuie (§5.3). Subrogation, délais de réclamation, régime
   selon l'affiliation de l'agent, déclaration à l'assureur : à faire vérifier,
   `BASCULE drh-fpt` ou `recherche-juridique` — rien à trancher ici.
 
@@ -412,7 +414,7 @@ dès que la question porte sur :
 | Conditions précises de qualification d'une créance éteinte | **À vérifier** |
 | Liste et numéros des comptes du chapitre 013 | **À relire** dans l'instruction de l'exercice en cause |
 | Imputation des remboursements d'un assureur statutaire | **À vérifier** |
-| Traitement d'un trop-versé selon l'exercice de sa régularisation (mandat ou titre) | **À vérifier** |
+| Trop-versé : créance de remboursement ou rectification du mandat initial, imputation et rattachement | **À qualifier** selon l'opération, avec le comptable public (§5.10) |
 
 ---
 

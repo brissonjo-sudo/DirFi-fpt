@@ -326,12 +326,12 @@
 - **Branche** : `references/execution-recette.md` §5.10, §9
 - **Contexte (anonymisé)** : même lot.
 - **Constat** : non établis par les passages lus de l'instruction M57 —
-  imputation des remboursements d'un assureur statutaire ; traitement d'un
-  trop-versé selon qu'il est régularisé sur l'exercice du versement ou sur un
-  exercice ultérieur ; libellés exacts des comptes. Le tome II n'a été lu
-  qu'à l'écran ; l'arrêté approuvant l'instruction n'a pas été relu. La
-  branche décrit le régime du titre de recettes sans en citer le texte de
-  base.
+  imputation des remboursements d'un assureur statutaire ; application
+  du circuit de l'indu à une situation individuelle. La relecture du tome II
+  confirme le chapitre 013 et distingue les rectifications de mandats en
+  exercice courant ou clos ; l'article 1er de l'arrêté du 30 décembre 2025
+  confirme les annexes applicables à partir de l'exercice 2026. La branche
+  décrit le régime du titre de recettes sans en citer le texte de base.
 - **Action proposée** : relire l'instruction et le texte de base du titre
   avant toute affirmation ; ne rien écrire d'ici là.
 - **Statut** : à traiter

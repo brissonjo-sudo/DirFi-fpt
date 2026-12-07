@@ -21,12 +21,14 @@ skills. Garde-fous §5.2 et §5.3 et champ `description:` inchangés.
   §8, §9, §11, §12).
 - **Lu, et comment** : instruction M57, tome II §1.3.2.1 et tome I
   (commentaire des comptes de charges de personnel), version applicable au
-  01/01/2026, consultés le 07/12/2026 par lecture visuelle des PDF officiels
-  dans un navigateur. `references/references-verifiees.md` §9 (nouveau).
-  Aucun numéro de compte détaillé n'est écrit.
-- **Non établi, écrit comme tel** : imputation des remboursements d'un
-  assureur statutaire ; traitement d'un trop-versé selon l'exercice de sa
-  régularisation (réduction de mandat ou titre).
+  01/01/2026 ; relecture du tome II sur les rectifications de mandats et de
+  l'article 1er de l'arrêté du 30 décembre 2025 le 07/12/2026.
+  `references/references-verifiees.md` §9 (nouveau). Aucun numéro de compte
+  détaillé n'est écrit.
+- **À vérifier** : imputation des remboursements d'un assureur statutaire ;
+  qualification, imputation et rattachement d'un trop-versé individuel.
+  Distinguer l'écriture type d'une créance de remboursement et la
+  rectification d'un mandat (exercice en cours ou clos).
 - **`references/prospective-analyse.md` §5.7** : comparer à périodes égales ;
   isoler régularisations et recouvrements ponctuels ; ne pas calibrer une
   prévision sur une année exceptionnelle (méthode).
