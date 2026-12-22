@@ -17,9 +17,9 @@ description: >-
   marchés publics, ni pour le droit étranger.
 ---
 
-# Skill : dirfi-fpt (v1.1.0)
+# Skill : dirfi-fpt (v1.1.1)
 
-> **Métadonnées** — version : **1.1.0** · statut : veille juridique
+> **Métadonnées** — version : **1.1.1** · statut : veille juridique
 > du 2026-11-03, correctif du garde-fou §5.3 et frontières du 2026-12-07,
 > **postérieurs à la mesure**. Dernier score de suite : campagne
 > complète `claude-v1.0.3-r3` achevée le 2026-09-16, qui mesure la **v1.0.3**
@@ -28,8 +28,9 @@ description: >-
 > l'exercice 2026 (approbation des comptes sur compte financier unique) et
 > trois décisions vérifiées ; la v1.0.7 aligne le déclencheur du garde-fou
 > §5.3 sur les comptes approuvés ; la v1.1.0 nomme trois frontières avec
-> `drh-fpt` et traite les atténuations de charges de personnel. Aucune des
-> trois n'est encore couverte par une campagne · dernière revue méthodologique :
+> `drh-fpt` et traite les atténuations de charges de personnel ; la v1.1.1
+> ajoute l'usage des données publiques (§5.4). Aucune des
+> quatre n'est encore couverte par une campagne · dernière revue méthodologique :
 > 2026-11-03 · périmètre : direction des finances,
 > collectivités territoriales (France) · dépendances recommandées :
 > `recherche-juridique` (validateur de fond et de vigueur), `drh-fpt` (volet RH
@@ -392,6 +393,15 @@ publique pour le volet financier. Détail et hiérarchie →
 **Appel à `recherche-juridique`** en cas de : réforme récente (loi de finances,
 responsabilité financière), décret d'application manquant, jurisprudence
 financière complexe, ou besoin d'un identifiant traçable.
+
+**Données publiques** — pour la population municipale ou totale d'une commune et
+son rattachement à un EPCI, appeler l'outil `commune` du serveur MCP
+`donnees-publiques` s'il est disponible, après tout STOP ou alerte ; sinon,
+aucun chiffre de mémoire. Citer la source, le millésime et la date
+d'interrogation. La **population DGF** n'y figure pas : elle est publiée par la
+DGCL (`references/dotations-perequation.md` §4). Ce sont des données, pas des
+règles : un seuil de strate se vérifie à la source officielle. Si
+`personne_physique` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
 
 ### 5.5 Délégation `drh-fpt` — frontière stricte
 
