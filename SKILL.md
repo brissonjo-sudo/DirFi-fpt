@@ -401,7 +401,8 @@ aucun chiffre de mémoire. Citer la source, le millésime et la date
 d'interrogation. La **population DGF** n'y figure pas : elle est publiée par la
 DGCL (`references/dotations-perequation.md` §4). Ce sont des données, pas des
 règles : un seuil de strate se vérifie à la source officielle. Si
-`personne_physique` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
+`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant
+toute réutilisation.
 
 ### 5.5 Délégation `drh-fpt` — frontière stricte
 

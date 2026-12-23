@@ -16,7 +16,8 @@ PATCH : précision d'usage, non mesurée. Garde-fous §5.2 et §5.3 et champ
 - **`SKILL.md` §5.4** : la population municipale ou totale et le rattachement à un
   EPCI se lisent par l'outil `commune` du serveur MCP `donnees-publiques`
   lorsqu'il est disponible, avec source, millésime et date. La population DGF
-  reste celle de la DGCL. Aucun seuil n'en est déduit.
+  reste celle de la DGCL. Aucun seuil n'en est déduit. Cadrage `dpo-ct` si
+  `personne_physique` ou `diffusion_partielle` vaut `true`.
 - Origine : ADR 0047 du plugin `collectivite-territoriale`.
 
 ## [1.1.0] — 2026-12-07 — atténuations de charges de personnel, frontières avec `drh-fpt`
