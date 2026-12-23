@@ -394,15 +394,19 @@ publique pour le volet financier. Détail et hiérarchie →
 responsabilité financière), décret d'application manquant, jurisprudence
 financière complexe, ou besoin d'un identifiant traçable.
 
-**Données publiques** — pour la population municipale ou totale d'une commune et
+**Données publiques** : pour la population municipale ou totale d'une commune et
 son rattachement à un EPCI, appeler l'outil `commune` du serveur MCP
-`donnees-publiques` s'il est disponible, après tout STOP ou alerte ; sinon,
-aucun chiffre de mémoire. Citer la source, le millésime et la date
-d'interrogation. La **population DGF** n'y figure pas : elle est publiée par la
-DGCL (`references/dotations-perequation.md` §4). Ce sont des données, pas des
-règles : un seuil de strate se vérifie à la source officielle. Si
-`personne_physique` ou `diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant
-toute réutilisation.
+`donnees-publiques` s'il est disponible, après tout STOP ou alerte ; sinon, aucun
+chiffre de mémoire. N'envoyer que le nom ou le code de la commune et son
+département, jamais un élément personnel ou de dossier ; en cas de doute, cadrage
+`dpo-ct` avant l'appel. Valeur recalculée, non authentifiée ou à confirmer,
+millésime inconnu, réponse partielle ou tronquée, serveur en échec : ne chiffrer
+aucune dotation, ne conclure sur aucun seuil et vérifier à la source officielle.
+Citer la source, le millésime et la date d'interrogation. La **population DGF**
+n'y figure pas : elle est publiée par la DGCL
+(`references/dotations-perequation.md` §4). Ce sont des données, pas des règles :
+un seuil de strate se vérifie à la source officielle. Si `personne_physique` ou
+`diffusion_partielle` vaut `true`, cadrage `dpo-ct` avant toute réutilisation.
 
 ### 5.5 Délégation `drh-fpt` — frontière stricte
 
