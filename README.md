@@ -114,8 +114,8 @@ python3 scripts/validate_repo.py
 Contrôle le frontmatter, la présence verbatim des garde-fous, la cohérence des
 versions, la complétude des couches, la résolution de tous les liens internes,
 l'absence d'identifiant Légifrance en dur hors du registre vérifié, et l'absence
-de données personnelles. Exécuté en intégration continue à chaque push et
-pull request (`.github/workflows/validate.yml`).
+de données personnelles. Exécuté en intégration continue sur chaque
+pull request et sur `main` (`.github/workflows/validate.yml`).
 
 ## Apprentissage et versioning
 
