@@ -20,7 +20,9 @@ PATCH : précision d'usage, non mesurée. Garde-fous §5.2 et §5.3 et champ
   `personne_physique` ou `diffusion_partielle` vaut `true`. Avant l'appel, envoi
   limité à la commune. Sur une valeur douteuse ou un serveur en échec, ni dotation
   chiffrée ni conclusion sur un seuil.
-- Origine : ADR 0047 du plugin `collectivite-territoriale`.
+- Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
+  serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
+  s'abstient.
 
 ## [1.1.0] — 2026-12-07 — atténuations de charges de personnel, frontières avec `drh-fpt`
 
