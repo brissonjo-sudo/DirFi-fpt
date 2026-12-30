@@ -377,13 +377,18 @@ def validate_public_data_cases(validation: Validation) -> None:
         validation.require(
             case["appel_outil"] == ("attendu" if result else "aucun"), f"{label} : appel incohérent"
         )
-        if result and "erreur" in result:
-            validation.require(bool(result["erreur"]), f"{label} : erreur simulée vide")
-        elif result:
+        if not result:
+            continue
+        outcome = "erreur" if "erreur" in result else "reponse"
+        complete = set(result) == {"outil", "parametres", outcome} and all(result.values())
+        validation.require(complete, f"{label} : outil, paramètres et un seul résultat attendus")
+        if complete and outcome == "reponse":
             answer = result["reponse"]
             compact = json.dumps(answer, ensure_ascii=False, separators=(",", ":"))
             validation.require(
-                set(answer) == envelope and len(compact) <= 1500,
+                set(answer) == envelope
+                and len(compact) <= 1500
+                and answer["interroge_le"][:10] == case["date"],
                 f"{label} : retour hors du contrat du serveur",
             )
 
