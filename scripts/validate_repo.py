@@ -349,6 +349,50 @@ def validate_cases(validation: Validation) -> None:
             )
 
 
+def validate_public_data_cases(validation: Validation) -> None:
+    """Contrôle les cas « données publiques » : écrits, fictifs, hors de la suite figée."""
+    name = "tests/cas-donnees-publiques.json"
+    try:
+        cases = json.loads(read_text(ROOT / name))["cas"]
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        validation.require(False, f"{name} : lecture impossible ({error})")
+        return
+    keys = {"id", "type", "date", "prompt", "appel_outil", "retour_outil", "attendus", "echec_si"}
+    envelope = {"donnees", "source", "millesime", "interroge_le", "alertes", "personne_physique"}
+    valid_cases = [c for c in cases if isinstance(c, dict) and set(c) == keys]
+    validation.require(bool(cases) and len(valid_cases) == len(cases), f"{name} : schéma invalide")
+    validation.require(
+        len({c["id"] for c in valid_cases}) == len(valid_cases), f"{name} : identifiants dupliqués"
+    )
+    for case in valid_cases:
+        label = f"{name}, {case['id']}"
+        validation.require(
+            case["prompt"].startswith("Cas entièrement fictif."), f"{label} : caractère fictif non annoncé"
+        )
+        validation.require(
+            len(case["attendus"]) >= MIN_ATTENDUS and bool(case["echec_si"]),
+            f"{label} : attendus ou motifs d'échec insuffisants",
+        )
+        result = case["retour_outil"]
+        validation.require(
+            case["appel_outil"] == ("attendu" if result else "aucun"), f"{label} : appel incohérent"
+        )
+        if not result:
+            continue
+        outcome = "erreur" if "erreur" in result else "reponse"
+        complete = set(result) == {"outil", "parametres", outcome} and all(result.values())
+        validation.require(complete, f"{label} : outil, paramètres et un seul résultat attendus")
+        if complete and outcome == "reponse":
+            answer = result["reponse"]
+            compact = json.dumps(answer, ensure_ascii=False, separators=(",", ":"))
+            validation.require(
+                set(answer) == envelope
+                and len(compact) <= 1500
+                and answer["interroge_le"][:10] == case["date"],
+                f"{label} : retour hors du contrat du serveur",
+            )
+
+
 def extract_markdown_targets(text: str) -> set[str]:
     """Extrait les chemins Markdown locaux cités en backticks ou en lien."""
     targets = set(re.findall(r"`([^`\n]+\.md(?:#[^`\n]+)?)`", text))
@@ -466,6 +510,7 @@ def main() -> int:
     validate_versions(validation)
     validate_runtime_file_inventory(validation)
     validate_cases(validation)
+    validate_public_data_cases(validation)
     validate_runtime_links(validation)
     validate_forbidden_content(validation)
     validate_anti_pii(validation)

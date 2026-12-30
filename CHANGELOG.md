@@ -8,6 +8,29 @@ Versionnage sémantique **MAJEUR.MINEUR.PATCH**.
 
 ---
 
+## [1.1.1], 2026-12-22, candidate non publiée : données publiques de population
+
+PATCH : précision d'usage, non mesurée. Garde-fous §5.2 et §5.3 et champ
+`description:` inchangés.
+
+- **`SKILL.md` §5.4** : la population municipale ou totale et le rattachement à un
+  EPCI se lisent par l'outil `commune` du serveur MCP `donnees-publiques`
+  lorsqu'il est disponible, avec source, millésime et date. La population DGF
+  reste celle de la DGCL. Aucun seuil n'en est déduit. Cadrage `dpo-ct` si
+  `personne_physique` ou `diffusion_partielle` vaut `true`. Avant l'appel, envoi
+  limité à la commune. Sur une valeur douteuse ou un serveur en échec, ni dotation
+  chiffrée ni conclusion sur un seuil.
+- Relecture du 30/12/2026 : chaque entrée de population est lue avec son propre
+  statut, son millésime et ses alertes ; seule l'entrée en vigueur à la date et pour
+  le périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du
+  chiffre : la valeur se vérifie dans la publication officielle avant tout usage
+  opposable. L'adresse de la source est citée.
+- `tests/cas-donnees-publiques.json` : onze cas sur retours d'outil fictifs,
+  écrits et non joués, hors de la suite figée et de son seuil.
+- Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
+  serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
+  s'abstient.
+
 ## [1.1.0] — 2026-12-07 — atténuations de charges de personnel, frontières avec `drh-fpt`
 
 MINEUR : nouvelles frontières (ADR-0004). Retour d'usage : un sujet à cheval
