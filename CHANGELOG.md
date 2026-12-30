@@ -25,6 +25,8 @@ PATCH : précision d'usage, non mesurée. Garde-fous §5.2 et §5.3 et champ
   le périmètre demandés est retenue. Un décret identifié ne vaut pas contrôle du
   chiffre : la valeur se vérifie dans la publication officielle avant tout usage
   opposable. L'adresse de la source est citée.
+- `tests/cas-donnees-publiques.json` : huit cas sur retours d'outil fictifs,
+  écrits et non joués, hors de la suite figée et de son seuil.
 - Origine : ADR 0048 du plugin `collectivite-territoriale` (0047 à l'origine). Le
   serveur est facultatif : l'utilisateur l'ajoute lui-même, et sans lui la consigne
   s'abstient.
