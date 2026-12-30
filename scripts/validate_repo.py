@@ -377,7 +377,9 @@ def validate_public_data_cases(validation: Validation) -> None:
         validation.require(
             case["appel_outil"] == ("attendu" if result else "aucun"), f"{label} : appel incohérent"
         )
-        if result:
+        if result and "erreur" in result:
+            validation.require(bool(result["erreur"]), f"{label} : erreur simulée vide")
+        elif result:
             answer = result["reponse"]
             compact = json.dumps(answer, ensure_ascii=False, separators=(",", ":"))
             validation.require(
